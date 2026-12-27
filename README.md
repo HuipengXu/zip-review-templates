@@ -4,6 +4,10 @@ A free worked example for a monthly plumbing client report. The question is simp
 
 [Open the free ZIP Review tool](https://zip-review.pages.dev/?utm_source=github&utm_content=templates) · [Read the comparison method](https://zip-review.pages.dev/compare-maps-scans) · [Preview the client report](https://zip-review.pages.dev/sample-report.pdf)
 
+[![Fictional plumbing client report showing Maps coverage and closed jobs in five service ZIPs](sample-report.jpg)](https://zip-review.pages.dev/?utm_source=github&utm_content=readme_preview)
+
+[Download the free offline kit](https://github.com/HuipengXu/zip-review-templates/releases/download/v1.0.0/ZIP-Review-Free-Kit-v1.0.zip) · [Which export is hardest to get? Join the discussion](https://github.com/HuipengXu/zip-review-templates/discussions/1)
+
 ## Try it with a spreadsheet
 
 All the data below is fictional. Keep ZIPs as five-character text. Use the same business, query, point coordinates and comparable scan times.
