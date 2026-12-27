@@ -8,6 +8,14 @@ A free worked example for a monthly plumbing client report. The question is simp
 
 [Download the free offline kit](https://github.com/HuipengXu/zip-review-templates/releases/download/v1.0.0/ZIP-Review-Free-Kit-v1.0.zip) · [Which export is hardest to get? Join the discussion](https://github.com/HuipengXu/zip-review-templates/discussions/1)
 
+## Google Maps top 3 coverage calculator
+
+[Download the offline calculator](https://github.com/HuipengXu/zip-review-templates/releases/download/v1.0.0/ZIP-Review-Calculator.html) and open the HTML file in your browser. Enter the number of matched locations, the number in the top 3 last time, and the number in the top 3 this time. Copy the resulting paragraph into your client report. The calculation runs locally.
+
+For a quick check, try **9, 7, 4**. Coverage fell from 77.8% to 44.4%. Calculate the change from the original counts, (4 − 7) ÷ 9 × 100, to get a drop of **33.3 percentage points**. Subtracting the rounded percentages would give 33.4 instead.
+
+Only have a partial scan? If a lookup failed in either period, exclude that location from both counts. A confirmed position of 12 is still a valid observation outside the top 3.
+
 ## Try it with a spreadsheet
 
 All the data below is fictional. Keep ZIPs as five-character text. Use the same business, query, point coordinates and comparable scan times.
